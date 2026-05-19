@@ -1,0 +1,26 @@
+# Build output
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.db
+
+# Claude local settings
+.claude/
+
+# Original large images
+resources/cat_original.png
+
+# OS
+Thumbs.db
+.DS_Store
